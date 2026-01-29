@@ -1,0 +1,150 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunny Honey Co. - Premium Natural Honey</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header Section: Navigation and branding -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>🍯 Sunny Honey Co.</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#shop">Shop</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section: Welcome banner with call-to-action -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2>Pure, Natural Honey</h2>
+            <p>From our hives to your home</p>
+            <a href="#shop" class="cta-button">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Main Container: Products and Cart Side-by-Side -->
+    <div class="main-container">
+        <!-- Shop Section: Product catalog with three honey products -->
+        <section id="shop" class="shop-section">
+            <h2>Our Honey Collection</h2>
+            
+            <div class="products-grid">
+                <!-- Product 1: Wildflower Honey -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1587049352851-8d4e89133924?w=600&h=400&fit=crop" alt="Wildflower Honey jar with flowers">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Wildflower Honey</h3>
+                        <p class="product-description">A delicate blend of wildflowers, perfect for tea and toast. Light and floral with a smooth finish.</p>
+                        <p class="product-price">$12.99</p>
+                        <button class="add-to-cart-btn" data-name="Wildflower Honey" data-price="12.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 2: Clover Honey -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=600&h=400&fit=crop" alt="Clover Honey in glass jar">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Clover Honey</h3>
+                        <p class="product-description">Classic, mild sweetness with a hint of vanilla. Great for baking and everyday use.</p>
+                        <p class="product-price">$10.99</p>
+                        <button class="add-to-cart-btn" data-name="Clover Honey" data-price="10.99">Add to Cart</button>
+                    </div>
+                </div>
+
+                <!-- Product 3: Raw Mountain Honey -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <img src="https://images.unsplash.com/photo-1558642452-9d2a7deb7f62?w=600&h=400&fit=crop&q=80" alt="Raw Mountain Honey with honeycomb">
+                    </div>
+                    <div class="product-info">
+                        <h3 class="product-name">Raw Mountain Honey</h3>
+                        <p class="product-description">Unfiltered and unpasteurized, rich in antioxidants. Bold flavor with natural pollen.</p>
+                        <p class="product-price">$15.99</p>
+                        <button class="add-to-cart-btn" data-name="Raw Mountain Honey" data-price="15.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cart Section: Shopping cart summary panel -->
+        <aside class="cart-panel">
+            <h3>Shopping Cart</h3>
+            <div id="cart-items">
+                <!-- Cart items will be dynamically added here by JavaScript -->
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-total">
+                <h4>Total: $<span id="cart-total">0.00</span></h4>
+                <button class="checkout-btn">Checkout</button>
+            </div>
+        </aside>
+    </div>
+
+    <!-- Contact Section: Business information and contact details -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <p>Have questions about our honey? We'd love to hear from you!</p>
+
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p>📧 Email: hello@sunnyhoneyco.example</p>
+                    <p>📞 Phone: (555) 123-4567</p>
+                    <p>📍 Location: 123 Meadow Lane, Bee Valley, USA</p>
+                </div>
+
+                <form class="contact-form" id="contact-form">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject</label>
+                        <select id="subject" name="subject">
+                            <option value="general">General Inquiry</option>
+                            <option value="order">Order Question</option>
+                            <option value="wholesale">Wholesale Inquiry</option>
+                            <option value="feedback">Feedback</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" placeholder="How can we help you?" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer: Copyright and additional information -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2024 Sunny Honey Co. All rights reserved. | Practice Website for Educational Purposes</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for interactivity -->
+    <script src="script.js"></script>
+</body>
+</html>
